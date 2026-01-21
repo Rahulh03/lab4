@@ -1,2 +1,6 @@
 hello
+<<<<<<< HEAD
 welcome
+=======
+well
+>>>>>>> 5f8ac81 (hello)
